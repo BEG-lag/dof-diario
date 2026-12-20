@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "source": "https://sidof.segob.gob.mx/dof/sidof/notas/19-12-2026",
+  "total_notes": 1,
+  "total_avisos": 0,
+  "editions": [{"edition": "vespertina", "notes": 1, "avisos": 0, "diario_ids": [331625], "pdf_urls": ["https://sidof.segob.gob.mx/dof/sidof/documentos/pdf/331625"]}],
+  "notes": [
+    {"id": 5808257, "edition": "vespertina", "order": 2, "section": "UNICA", "diario_id": 331625, "page": 2, "branch": "PODER EJECUTIVO", "branch_code": "PE", "agency": "PRESIDENCIA DE LA REPUBLICA", "title": "Decreto por el que se entrega, en restitución y resarcimiento, a favor del Pueblo Yaqui los predios denominados \"El Tigre y/o Rancho El Tigre\", con una superficie de 1,207-85-73.07 hectáreas (mil doscientas siete hectáreas, ochenta y cinco áreas, setenta y tres punto cero siete centiáreas); \"El Rescate y/o Rancho El Rescate\", con una superficie de 2,588-35-88.42 hectáreas (dos mil quinientas ochenta y ocho hectáreas, treinta y cinco áreas, ochenta y ocho punto cuarenta y dos centiáreas), y \"Rancho las Palomas y/o Las Palomas y/o Cerro Tordillo\", con una superficie de 3,243-63- 29.30 hectáreas (tres mil doscientas cuarenta y tres hectáreas, sesenta y tres áreas, veintinueve punto treinta centiáreas), ubicados en el municipio de Cajeme del estado de Sonora.", "aviso": false, "has_doc": true, "has_pdf": true, "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808257&fecha=19/12/2026"}
+  ]
+}
